@@ -1,0 +1,327 @@
+[
+  {
+    "plato": "Caldo de lomo",
+    "ingredientes": [
+      { "nombre": "Cebolla", "cantidad": "4-6", "unidad": "unidades" },
+      { "nombre": "Verdura surtida", "cantidad": 3, "unidad": "paquetes" },
+      { "nombre": "Zanahoria", "cantidad": "4-6", "unidad": "unidades" },
+      { "nombre": "Caldo de verduras", "cantidad": 4, "unidad": "calugas" },
+      { "nombre": "Sal", "cantidad": 200, "unidad": "gramos" },
+      { "nombre": "Huesos carnudos", "cantidad": 2, "unidad": "kilos" },
+      { "nombre": "Concentrado de lomo", "cantidad": 5, "unidad": "litros" },
+      { "nombre": "Agua", "cantidad": 55, "unidad": "litros" }
+    ]
+  },
+  {
+    "plato": "Lomo aliñado",
+    "ingredientes": [
+      { "nombre": "Sal", "cantidad": 4000, "unidad": "gramos" },
+      { "nombre": "Ají de color", "cantidad": 480, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 160, "unidad": "gramos" },
+      { "nombre": "Eneldo", "cantidad": 45, "unidad": "gramos" },
+      { "nombre": "Orégano", "cantidad": 200, "unidad": "gramos" },
+      { "nombre": "Vinagre", "cantidad": 100, "unidad": "cc por pieza" }
+    ]
+  },
+  {
+    "plato": "Fricandelas (Formula 1)",
+    "ingredientes": [
+      { "nombre": "Carne molida", "cantidad": 7, "unidad": "kilos" },
+      { "nombre": "Pan seco", "cantidad": 0.5, "unidad": "kilos" },
+      { "nombre": "Ajo", "cantidad": 3, "unidad": "gajos" },
+      { "nombre": "Sal", "cantidad": 100, "unidad": "gramos" },
+      { "nombre": "Huevos", "cantidad": 5, "unidad": "unidades" },
+      { "nombre": "Perejil", "cantidad": 2, "unidad": "paquetes" },
+      { "nombre": "Pimienta", "cantidad": 5, "unidad": "gramos" },
+      { "nombre": "Comino", "cantidad": 2.5, "unidad": "gramos" },
+      { "nombre": "Cebolla molida", "cantidad": 1.8, "unidad": "kilos" },
+      { "nombre": "Nuez moscada", "cantidad": 5, "unidad": "gramos" },
+      { "nombre": "Pimentón rojo", "cantidad": 1, "unidad": "unidad" },
+      { "nombre": "Pimentón verde", "cantidad": 1, "unidad": "unidad" }
+    ]
+  },
+  {
+    "plato": "Fricandelas (Formula 2)",
+    "ingredientes": [
+      { "nombre": "Carne molida", "cantidad": 14, "unidad": "kilos" },
+      { "nombre": "Pan seco", "cantidad": 1, "unidad": "kilo" },
+      { "nombre": "Ajo", "cantidad": 5, "unidad": "gajos" },
+      { "nombre": "Sal", "cantidad": 200, "unidad": "gramos" },
+      { "nombre": "Huevos", "cantidad": 10, "unidad": "unidades" },
+      { "nombre": "Perejil", "cantidad": 4, "unidad": "paquetes" },
+      { "nombre": "Pimienta", "cantidad": 10, "unidad": "gramos" },
+      { "nombre": "Comino", "cantidad": 5, "unidad": "gramos" },
+      { "nombre": "Cebolla molida", "cantidad": 3.6, "unidad": "kilos" },
+      { "nombre": "Nuez moscada", "cantidad": 10, "unidad": "gramos" },
+      { "nombre": "Pimentón rojo", "cantidad": 2, "unidad": "unidades" },
+      { "nombre": "Pimentón verde", "cantidad": 2, "unidad": "unidades" }
+    ]
+  },
+  {
+    "plato": "Mayonesa (yema líquida)",
+    "ingredientes": [
+      { "nombre": "Yema líquida", "cantidad": 500, "unidad": "cc" },
+      { "nombre": "Aceite", "cantidad": 12600, "unidad": "cc" },
+      { "nombre": "Agua", "cantidad": 600, "unidad": "cc" },
+      { "nombre": "Sal", "cantidad": 60, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Mayonesa (yema en polvo)",
+    "ingredientes": [
+      { "nombre": "Yema en polvo", "cantidad": 500, "unidad": "gramos" },
+      { "nombre": "Aceite", "cantidad": 9000, "unidad": "cc" },
+      { "nombre": "Agua", "cantidad": 1600, "unidad": "cc" },
+      { "nombre": "Sal", "cantidad": 60, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Crudos (Formula 1)",
+    "ingredientes": [
+      { "nombre": "Carne (Posta al vacío)", "cantidad": 1, "unidad": "kilo" },
+      { "nombre": "Cebolla molida", "cantidad": 125, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 2.5, "unidad": "gramos" },
+      { "nombre": "Sal", "cantidad": 15, "unidad": "gramos" },
+      { "nombre": "Aceite", "cantidad": 25, "unidad": "cc" }
+    ]
+  },
+  {
+    "plato": "Crudos (Formula 2)",
+    "ingredientes": [
+      { "nombre": "Carne (Posta al vacío)", "cantidad": 2, "unidad": "kilos" },
+      { "nombre": "Cebolla molida", "cantidad": 250, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 5, "unidad": "gramos" },
+      { "nombre": "Sal", "cantidad": 30, "unidad": "gramos" },
+      { "nombre": "Aceite", "cantidad": 50, "unidad": "cc" }
+    ]
+  },
+  {
+    "plato": "Crudos (Formula 3)",
+    "ingredientes": [
+      { "nombre": "Carne (Posta al vacío)", "cantidad": 4, "unidad": "kilos" },
+      { "nombre": "Cebolla molida", "cantidad": 500, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 10, "unidad": "gramos" },
+      { "nombre": "Sal", "cantidad": 60, "unidad": "gramos" },
+      { "nombre": "Aceite", "cantidad": 100, "unidad": "cc" }
+    ]
+  },
+  {
+    "plato": "Crudos (Formula 4)",
+    "ingredientes": [
+      { "nombre": "Carne (Posta al vacío)", "cantidad": 8, "unidad": "kilos" },
+      { "nombre": "Cebolla molida", "cantidad": 1000, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 20, "unidad": "gramos" },
+      { "nombre": "Sal", "cantidad": 120, "unidad": "gramos" },
+      { "nombre": "Aceite", "cantidad": 200, "unidad": "cc" }
+    ]
+  },
+  {
+    "plato": "Amasijo de pan (Formula 1)",
+    "ingredientes": [
+      { "nombre": "Harina", "cantidad": 8.5, "unidad": "kilos" },
+      { "nombre": "Sal", "cantidad": 170, "unidad": "gramos" },
+      { "nombre": "Manteca", "cantidad": 700, "unidad": "gramos" },
+      { "nombre": "Levadura", "cantidad": 170, "unidad": "gramos" },
+      { "nombre": "Azúcar", "cantidad": 230, "unidad": "gramos" },
+      { "nombre": "Agua", "cantidad": 4.5, "unidad": "litros" }
+    ]
+  },
+  {
+    "plato": "Amasijo de pan (Formula 2)",
+    "ingredientes": [
+      { "nombre": "Harina", "cantidad": 12.5, "unidad": "kilos" },
+      { "nombre": "Sal", "cantidad": 250, "unidad": "gramos" },
+      { "nombre": "Manteca", "cantidad": 1050, "unidad": "gramos" },
+      { "nombre": "Levadura", "cantidad": 250, "unidad": "gramos" },
+      { "nombre": "Azúcar", "cantidad": 350, "unidad": "gramos" },
+      { "nombre": "Agua", "cantidad": 6, "unidad": "litros" }
+    ]
+  },
+  {
+    "plato": "Amasijo empanada frita (Formula 1)",
+    "ingredientes": [
+      { "nombre": "Harina", "cantidad": 4, "unidad": "kilos" },
+      { "nombre": "Sal", "cantidad": 90, "unidad": "gramos" },
+      { "nombre": "Manteca", "cantidad": 200, "unidad": "gramos" },
+      { "nombre": "Agua", "cantidad": 1.5, "unidad": "litros" }
+    ]
+  },
+  {
+    "plato": "Amasijo empanada horno (Formula 1)",
+    "ingredientes": [
+      { "nombre": "Harina", "cantidad": 3, "unidad": "kilos" },
+      { "nombre": "Polvo de hornear", "cantidad": 45, "unidad": "gramos" },
+      { "nombre": "Manteca", "cantidad": 375, "unidad": "gramos" },
+      { "nombre": "Sal", "cantidad": 50, "unidad": "gramos" },
+      { "nombre": "Leche", "cantidad": 600, "unidad": "cc" },
+      { "nombre": "Vino blanco", "cantidad": 200, "unidad": "cc" },
+      { "nombre": "Agua", "cantidad": 400, "unidad": "cc" }
+    ]
+  },
+  {
+    "plato": "Pino vacuno (frito, Formula 1)",
+    "ingredientes": [
+      { "nombre": "Recorte posta negra o sobrecostilla", "cantidad": 15, "unidad": "kilos" },
+      { "nombre": "Sal", "cantidad": 200, "unidad": "gramos" },
+      { "nombre": "Ají rojo", "cantidad": 100, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 10, "unidad": "gramos" },
+      { "nombre": "Comino", "cantidad": 40, "unidad": "gramos" },
+      { "nombre": "Cebolla picada", "cantidad": 8.5, "unidad": "kilos" },
+      { "nombre": "Harina", "cantidad": 1000, "unidad": "gramos" },
+      { "nombre": "Jugo de cebolla", "cantidad": 1.5, "unidad": "litros" }
+    ]
+  },
+  {
+    "plato": "Pino vacuno (frito, Formula 2)",
+    "ingredientes": [
+      { "nombre": "Recorte posta negra o sobrecostilla", "cantidad": 25, "unidad": "kilos" },
+      { "nombre": "Sal", "cantidad": 400, "unidad": "gramos" },
+      { "nombre": "Ají rojo", "cantidad": 200, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 20, "unidad": "gramos" },
+      { "nombre": "Comino", "cantidad": 60, "unidad": "gramos" },
+      { "nombre": "Cebolla picada", "cantidad": 14, "unidad": "kilos" },
+      { "nombre": "Harina", "cantidad": 1500, "unidad": "gramos" },
+      { "nombre": "Jugo de cebolla", "cantidad": 2.5, "unidad": "litros" }
+    ]
+  },
+  {
+    "plato": "Pino vacuno (horno)",
+    "ingredientes": [
+      { "nombre": "Posta rosada", "cantidad": 1, "unidad": "kilo" },
+      { "nombre": "Cebolla picada", "cantidad": 2, "unidad": "kilos" },
+      { "nombre": "Manteca", "cantidad": 60, "unidad": "gramos" },
+      { "nombre": "Ají de color", "cantidad": 20, "unidad": "gramos" },
+      { "nombre": "Orégano", "cantidad": 4, "unidad": "gramos" },
+      { "nombre": "Comino", "cantidad": 3, "unidad": "gramos" },
+      { "nombre": "Sal", "cantidad": 35, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 1, "unidad": "gramo" },
+      { "nombre": "Harina", "cantidad": 30, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Pino camarones (Formula 1)",
+    "ingredientes": [
+      { "nombre": "Camarón", "cantidad": 2, "unidad": "kilos" },
+      { "nombre": "Sal", "cantidad": 20, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 1, "unidad": "pizca" },
+      { "nombre": "Vino blanco", "cantidad": 20, "unidad": "cc" },
+      { "nombre": "Mantequilla", "cantidad": 60, "unidad": "gramos" },
+      { "nombre": "Cebolla picada", "cantidad": 200, "unidad": "gramos" },
+      { "nombre": "Cilantro", "cantidad": 30, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Pino ostiones (Formula 1)",
+    "ingredientes": [
+      { "nombre": "Ostiones", "cantidad": 2, "unidad": "kilos" },
+      { "nombre": "Sal", "cantidad": 10, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 2, "unidad": "pizcas" },
+      { "nombre": "Ají de color", "cantidad": 2, "unidad": "gramos" },
+      { "nombre": "Vino blanco", "cantidad": 75, "unidad": "cc" },
+      { "nombre": "Mantequilla", "cantidad": 90, "unidad": "gramos" },
+      { "nombre": "Cebolla picada", "cantidad": 600, "unidad": "gramos" },
+      { "nombre": "Cilantro", "cantidad": 60, "unidad": "gramos" },
+      { "nombre": "Salsa de ostras", "cantidad": 3.5, "unidad": "cucharadas" }
+    ]
+  },
+  {
+    "plato": "Pino mariscos (Formula 1)",
+    "ingredientes": [
+      { "nombre": "Mariscos surtidos", "cantidad": 2, "unidad": "kilos" },
+      { "nombre": "Cebolla picada", "cantidad": 1, "unidad": "kilo" },
+      { "nombre": "Sal", "cantidad": 23, "unidad": "gramos" },
+      { "nombre": "Ají de color", "cantidad": 6, "unidad": "gramos" },
+      { "nombre": "Comino", "cantidad": 1.5, "unidad": "gramos" },
+      { "nombre": "Harina", "cantidad": 100, "unidad": "gramos" },
+      { "nombre": "Jugo de cebolla", "cantidad": 200, "unidad": "cc" },
+      { "nombre": "Pimienta", "cantidad": 1.5, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Pino pollo pesto",
+    "ingredientes": [
+      { "nombre": "Albahaca", "cantidad": 240, "unidad": "gramos" },
+      { "nombre": "Aceite de oliva", "cantidad": 150, "unidad": "cc" },
+      { "nombre": "Nuez", "cantidad": 9, "unidad": "unidades" },
+      { "nombre": "Queso parmesano", "cantidad": 45, "unidad": "gramos" },
+      { "nombre": "Sal", "cantidad": 1, "unidad": "pizca" },
+      { "nombre": "Ajo", "cantidad": 1, "unidad": "diente" },
+      { "nombre": "Pollo salteado", "cantidad": 1750, "unidad": "gramos" },
+      { "nombre": "Queso gouda rallado", "cantidad": 1200, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Pino espinaca choclo (Formula 1)",
+    "ingredientes": [
+      { "nombre": "Espinaca", "cantidad": 1.5, "unidad": "kilos" },
+      { "nombre": "Mantequilla", "cantidad": 120, "unidad": "gramos" },
+      { "nombre": "Queso gouda rallado", "cantidad": 1000, "unidad": "gramos" },
+      { "nombre": "Sal", "cantidad": 10, "unidad": "gramos" },
+      { "nombre": "Choclo", "cantidad": 1000, "unidad": "gramos" },
+      { "nombre": "Pimienta", "cantidad": 1, "unidad": "pizca" }
+    ]
+  },
+  {
+    "plato": "Empanada de queso",
+    "ingredientes": [
+      { "nombre": "Queso en cubos", "cantidad": 85, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Empanada de pino",
+    "ingredientes": [
+      { "nombre": "Pino vacuno frío", "cantidad": 115, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Empanada napolitana",
+    "ingredientes": [
+      { "nombre": "Jamón de pierna", "cantidad": 15, "unidad": "gramos" },
+      { "nombre": "Tomate", "cantidad": 20, "unidad": "gramos" },
+      { "nombre": "Orégano", "cantidad": 1, "unidad": "pizca" },
+      { "nombre": "Queso laminado", "cantidad": 2, "unidad": "láminas" },
+      { "nombre": "Sal", "cantidad": 1, "unidad": "pizca" }
+    ]
+  },
+  {
+    "plato": "Empanada de camarones",
+    "ingredientes": [
+      { "nombre": "Camarones", "cantidad": 6, "unidad": "colitas" },
+      { "nombre": "Queso en cubos", "cantidad": 60, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Empanada de ostión",
+    "ingredientes": [
+      { "nombre": "Ostiones", "cantidad": 6, "unidad": "unidades" },
+      { "nombre": "Queso en cubos", "cantidad": 60, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Empanada de mariscos",
+    "ingredientes": [
+      { "nombre": "Pino mariscos frío", "cantidad": 100, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Empanada de pollo pesto",
+    "ingredientes": [
+      { "nombre": "Pino pollo pesto frío", "cantidad": 100, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Empanada espinaca choclo",
+    "ingredientes": [
+      { "nombre": "Pino espinaca choclo frío", "cantidad": 100, "unidad": "gramos" }
+    ]
+  },
+  {
+    "plato": "Empanada de pino horno",
+    "ingredientes": [
+      { "nombre": "Pino horno frío", "cantidad": 100, "unidad": "gramos" },
+      { "nombre": "Huevo duro", "cantidad": 0.5, "unidad": "unidad" },
+      { "nombre": "Aceitunas", "cantidad": 2, "unidad": "unidades" },
+      { "nombre": "Pasas", "cantidad": 3, "unidad": "unidades" }
+    ]
+  }
+]
